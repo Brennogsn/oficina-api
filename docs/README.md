@@ -25,6 +25,10 @@ git clone repositorio
 
 npm install
 
-3 - Rodar servidor
+3 - Configurar o banco
+
+Copie o arquivo `.env.example` para `.env` e preencha com os dados do seu PostgreSQL. O `.env` não vai para o GitHub.
+
+4 - Rodar servidor
 
 node src/server.js
